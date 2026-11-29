@@ -1,0 +1,44 @@
+# Arindam Dutta's academic website
+
+Static academic portfolio prepared for **https://arid29.github.io/**. Deployment has not yet been performed. The intended GitHub repository is `arid29/arid29.github.io`.
+
+## Preview
+
+Open `index.html` directly in a browser. Alternatively, run `python3 -m http.server 8000` from this directory and visit `http://localhost:8000` on the same computer. `website-preview.zip`, when present, contains only the public site files and can be copied to another computer and opened there.
+
+## Edit
+
+- `template.html`: biography, research, highlights, experience, education, service, and contact details.
+- `publications.json`: publication titles, authors, venues, links, summaries, images, and citations. The WACV 2027 statuses and under-review entries come from the supplied CV.
+- `styles.css`: responsive layout on a permanent white background. The page does not need JavaScript.
+- `assets/`: publication figures, local fonts, favicon, and the supplied portrait (`profile.jpeg`). The portrait uses the original image with its natural proportions.
+- `ArindamDutta_CurriculumVitae.pdf`: the downloadable CV, with the email text and link corrected to `arindam.dutta@email.ucr.edu` as requested.
+
+Under-review papers appear first, followed by publication years in descending order. First-author and coauthored work share the same list. Thumbnails open their full-resolution figures; there are no research-category filters.
+
+After edits, run:
+
+```bash
+python3 build.py
+```
+
+This generates `index.html` and rebuilds `_site/` from an explicit list of public files. No third-party Python packages or JavaScript build tools are needed. `_site/` is generated and ignored by Git.
+
+## GitHub Pages
+
+The workflow in `.github/workflows/pages.yml` builds and publishes `_site/` on pushes to `main`. In the intended repository, configure **Settings > Pages > Source > GitHub Actions**. Creating the repository and publishing require authenticated access to the `arid29` account. Existing project repositories, including SPINS, should remain separate.
+
+Reference: [GitHub's custom Pages workflow documentation](https://docs.github.com/en/pages/getting-started-with-github-pages/using-custom-workflows-with-github-pages).
+
+## Content and assets
+
+- Biography, appointments, education, awards, service, publication selection, and acceptance statuses: the CV supplied by Arindam Dutta on November 22, 2026. Contact email follows the user's subsequent correction.
+- Published-paper titles, author ordering, bibliographic entries, and paper links: the individual official CVF pages linked in `publications.json`. Figures are rendered from the corresponding papers' first-page figures as lossless PNGs. Some thumbnails show a focused qualitative excerpt; the linked complete figures are in `assets/figures/`. Copyright remains with the respective authors/publishers.
+- SPINS figure and summary: [Arindam's SPINS repository](https://github.com/arid29/SPINS), `main/assets/figures/SPINS_teaser.png` and README.
+- Publication summaries are concise paraphrases of the relevant papers; no abstract or citation is invented for unpublished work.
+- Lato font: distributed under the SIL Open Font License, included in `assets/OFL-Lato.txt`.
+- Layout references: [Sarosij Bose](https://sarosijbose.github.io/), [Jon Barron](https://jonbarron.info/), and [Chung Min Kim](https://chungmin99.github.io/). The implementation is original; reference sites' text, profile images, and analytics were not copied.
+
+## Validation
+
+Checked in Chromium on desktop and mobile layouts. Verified chronological publication ordering, expandable citations, thumbnail and full-figure loading, corrected email and CV download, local file/anchor integrity, no-JavaScript content, reduced-motion behavior, and absence of browser errors. The background remains white even when the browser prefers dark mode. Google Scholar blocks automated access, and LinkedIn was not checked automatically.
