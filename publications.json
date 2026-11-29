@@ -1,0 +1,344 @@
+[
+  {
+    "id": "spins",
+    "short": "SPINS",
+    "title": "SPINS: Sparsely-Supervised Human Novel View Synthesis from a Single Image",
+    "authors": "Arindam Dutta, Meng Zheng, Zhongpai Gao, Benjamin Planche, Anwesa Choudhuri, Terrence Chen, Ziyan Wu, Amit K. Roy-Chowdhury",
+    "year": "2027",
+    "venue": "WACV 2027",
+    "topics": [
+      "3d",
+      "human"
+    ],
+    "category": "Human reconstruction",
+    "image": "assets/spins.png",
+    "image_alt": "SPINS overview of human novel view synthesis with sparse-view supervision.",
+    "summary": "Learns single-image human 3D Gaussian reconstruction from sparse 2D views, using multiview diffusion and a perturb-and-reconstruct objective to improve consistency across viewpoints.",
+    "links": [
+      [
+        "Project",
+        "https://arid29.github.io/SPINS/"
+      ],
+      [
+        "Code",
+        "https://github.com/arid29/SPINS"
+      ]
+    ],
+    "image_full": "assets/figures/spins.png",
+    "image_width": 680,
+    "image_height": 352
+  },
+  {
+    "id": "diffuser",
+    "short": "Pose Diffuser",
+    "title": "Multi-modal Pose Diffuser: A Multimodal Generative Conditional Pose Prior",
+    "authors": "Calvin-Khang Ta, Arindam Dutta, Dripta S. Raychaudhuri, Amit K. Roy-Chowdhury",
+    "year": "2027",
+    "venue": "WACV 2027",
+    "topics": [
+      "human"
+    ],
+    "category": "Generative pose priors",
+    "links": []
+  },
+  {
+    "id": "posture",
+    "short": "POSTURE",
+    "title": "POSTURE: Pose Guided Unsupervised Domain Adaptation for Human Body Part Segmentation",
+    "authors": "Arindam Dutta, Rohit Lal, Yash Garg, Calvin-Khang Ta, Dripta S. Raychaudhuri, Amit K. Roy-Chowdhury",
+    "year": "2026",
+    "venue": "IEEE Transactions on Image Processing, 2026",
+    "topics": [
+      "human"
+    ],
+    "category": "Body-part segmentation",
+    "links": [
+      [
+        "Paper",
+        "https://doi.org/10.1109/TIP.2026.3689414"
+      ],
+      [
+        "Code",
+        "https://github.com/arid29/POSTURE"
+      ]
+    ]
+  },
+  {
+    "id": "two-views",
+    "short": "Two Views, One World",
+    "title": "Two Views, One World: Generative Wide-Baseline Stereo Reconstruction",
+    "authors": "Arindam Dutta, Sarosij Bose, Amit K. Roy-Chowdhury",
+    "year": "Under review",
+    "venue": "Under review",
+    "topics": [
+      "3d"
+    ],
+    "category": "Wide-baseline reconstruction",
+    "links": []
+  },
+  {
+    "id": "leaps",
+    "short": "LEAPS",
+    "title": "LEAPS: Learning Prediction Sets for Zero-Shot VLMs Without Target Calibration",
+    "authors": "Arindam Dutta, Salil Koner, Sayak Nag, B. S. Manjunath, Amit K. Roy-Chowdhury",
+    "year": "Under review",
+    "venue": "Under review",
+    "topics": [
+      "uncertainty"
+    ],
+    "category": "Reliable vision-language models",
+    "links": []
+  },
+  {
+    "id": "chrome",
+    "title": "CHROME: Clothed Human Reconstruction with Occlusion-Resilience and Multiview-Consistency from a Single Image",
+    "short": "CHROME",
+    "authors": "Arindam Dutta, Meng Zheng, Zhongpai Gao, Benjamin Planche, Anwesa Choudhuri, Terrence Chen, Amit K. Roy-Chowdhury, Ziyan Wu",
+    "year": "2025",
+    "venue": "ICCV 2025",
+    "award": "Highlight",
+    "topics": [
+      "3d",
+      "human"
+    ],
+    "category": "Computer vision",
+    "image": "assets/chrome.png",
+    "image_alt": "Multiview clothed human reconstructions from an occluded input image.",
+    "summary": "Reconstructs clothed humans from a single occluded image using multiview diffusion and 3D Gaussians, without ground-truth geometric priors or 3D supervision.",
+    "links": [
+      [
+        "Paper",
+        "https://openaccess.thecvf.com/content/ICCV2025/html/Dutta_CHROME_Clothed_Human_Reconstruction_with_Occlusion-Resilience_and_Multiview-Consistency_from_a_ICCV_2025_paper.html"
+      ],
+      [
+        "PDF",
+        "https://openaccess.thecvf.com/content/ICCV2025/papers/Dutta_CHROME_Clothed_Human_Reconstruction_with_Occlusion-Resilience_and_Multiview-Consistency_from_a_ICCV_2025_paper.pdf"
+      ],
+      [
+        "arXiv",
+        "https://arxiv.org/abs/2503.15671"
+      ]
+    ],
+    "bibtex": "@InProceedings{Dutta_2025_ICCV,\n    author    = {Dutta, Arindam and Zheng, Meng and Gao, Zhongpai and Planche, Benjamin and Choudhuri, Anwesa and Chen, Terrence and Roy-Chowdhury, Amit K. and Wu, Ziyan},\n    title     = {CHROME: Clothed Human Reconstruction with Occlusion-Resilience and Multiview-Consistency from a Single Image},\n    booktitle = {Proceedings of the IEEE/CVF International Conference on Computer Vision (ICCV)},\n    month     = {October},\n    year      = {2025},\n    pages     = {9124-9135}\n}",
+    "image_full": "assets/figures/chrome.png",
+    "image_width": 680,
+    "image_height": 195
+  },
+  {
+    "id": "uar",
+    "title": "Uncertainty-Aware Diffusion-Guided Refinement of 3D Scenes",
+    "short": "UAR-Scenes",
+    "authors": "Sarosij Bose, Arindam Dutta, Sayak Nag, Junge Zhang, Jiachen Li, Konstantinos Karydis, Amit K. Roy-Chowdhury",
+    "year": "2025",
+    "venue": "ICCV 2025",
+    "award": "",
+    "topics": [
+      "3d",
+      "uncertainty"
+    ],
+    "category": "Computer vision",
+    "image": "assets/uar.png",
+    "image_alt": "Two reconstructed room views produced by UAR-Scenes; open the full comparison figure.",
+    "summary": "Refines single-image 3D scene reconstructions with video diffusion, using uncertainty estimates to guide updates toward more reliable regions.",
+    "links": [
+      [
+        "Paper",
+        "https://openaccess.thecvf.com/content/ICCV2025/html/Bose_Uncertainty-Aware_Diffusion-Guided_Refinement_of_3D_Scenes_ICCV_2025_paper.html"
+      ],
+      [
+        "PDF",
+        "https://openaccess.thecvf.com/content/ICCV2025/papers/Bose_Uncertainty-Aware_Diffusion-Guided_Refinement_of_3D_Scenes_ICCV_2025_paper.pdf"
+      ],
+      [
+        "arXiv",
+        "https://arxiv.org/abs/2503.15742"
+      ],
+      [
+        "Project",
+        "https://sarosijbose.github.io/UAR-Scenes-Website/"
+      ]
+    ],
+    "bibtex": "@InProceedings{Bose_2025_ICCV,\n    author    = {Bose, Sarosij and Dutta, Arindam and Nag, Sayak and Zhang, Junge and Li, Jiachen and Karydis, Konstantinos and Roy-Chowdhury, Amit K.},\n    title     = {Uncertainty-Aware Diffusion-Guided Refinement of 3D Scenes},\n    booktitle = {Proceedings of the IEEE/CVF International Conference on Computer Vision (ICCV)},\n    month     = {October},\n    year      = {2025},\n    pages     = {28271-28281}\n}",
+    "image_full": "assets/figures/uar.png",
+    "image_width": 407,
+    "image_height": 560
+  },
+  {
+    "id": "visor",
+    "title": "Visibility guided Self-Supervised Occlusion-Resilient Human Pose Estimation",
+    "short": "VisOR",
+    "authors": "Arindam Dutta, Sarosij Bose, Rohit Kundu, Calvin-Khang Ta, Saketh Bachu, Konstantinos Karydis, Amit K. Roy-Chowdhury",
+    "year": "2026",
+    "venue": "WACV 2026",
+    "award": "",
+    "topics": [
+      "human"
+    ],
+    "category": "Computer vision",
+    "image": "assets/visor.png",
+    "image_alt": "Qualitative VisOR pose predictions compared with baseline methods under occlusion.",
+    "summary": "Combines a visibility-guided curriculum, iterative pseudo-label refinement, and learned pose priors to adapt human pose estimation to occluded target domains.",
+    "links": [
+      [
+        "Paper",
+        "https://openaccess.thecvf.com/content/WACV2026/html/Dutta_Visibility_guided_Self-Supervised_Occlusion-Resilient_Human_Pose_Estimation_WACV_2026_paper.html"
+      ],
+      [
+        "PDF",
+        "https://openaccess.thecvf.com/content/WACV2026/papers/Dutta_Visibility_guided_Self-Supervised_Occlusion-Resilient_Human_Pose_Estimation_WACV_2026_paper.pdf"
+      ],
+      [
+        "Code",
+        "https://github.com/arid29/VisOR"
+      ]
+    ],
+    "bibtex": "@InProceedings{Dutta_2026_WACV,\n    author    = {Dutta, Arindam and Bose, Sarosij and Kundu, Rohit and Ta, Calvin-Khang and Bachu, Saketh and Karydis, Konstantinos and Roy-Chowdhury, Amit K.},\n    title     = {Visibility guided Self-Supervised Occlusion-Resilient Human Pose Estimation},\n    booktitle = {Proceedings of the IEEE/CVF Winter Conference on Applications of Computer Vision (WACV)},\n    month     = {March},\n    year      = {2026},\n    pages     = {1054-1063}\n}",
+    "image_full": "assets/figures/visor.png",
+    "image_width": 488,
+    "image_height": 560
+  },
+  {
+    "id": "poise",
+    "title": "POISE: Pose Guided Human Silhouette Extraction Under Occlusions",
+    "short": "POISE",
+    "authors": "Arindam Dutta, Rohit Lal, Dripta S. Raychaudhuri, Calvin-Khang Ta, Amit K. Roy-Chowdhury",
+    "year": "2024",
+    "venue": "WACV 2024",
+    "award": "",
+    "topics": [
+      "human"
+    ],
+    "category": "Computer vision",
+    "image": "assets/poise.png",
+    "image_alt": "Pose-guided silhouette extraction compared with segmentation baselines.",
+    "summary": "Combines human pose predictions and segmentation estimates to recover more complete human silhouettes under occlusion, without additional training annotations.",
+    "links": [
+      [
+        "Paper",
+        "https://openaccess.thecvf.com/content/WACV2024/html/Dutta_POISE_Pose_Guided_Human_Silhouette_Extraction_Under_Occlusions_WACV_2024_paper.html"
+      ],
+      [
+        "PDF",
+        "https://openaccess.thecvf.com/content/WACV2024/papers/Dutta_POISE_Pose_Guided_Human_Silhouette_Extraction_Under_Occlusions_WACV_2024_paper.pdf"
+      ],
+      [
+        "arXiv",
+        "https://arxiv.org/abs/2311.05077"
+      ]
+    ],
+    "bibtex": "@InProceedings{Dutta_2024_WACV,\n    author    = {Dutta, Arindam and Lal, Rohit and Raychaudhuri, Dripta S. and Ta, Calvin-Khang and Roy-Chowdhury, Amit K.},\n    title     = {POISE: Pose Guided Human Silhouette Extraction Under Occlusions},\n    booktitle = {Proceedings of the IEEE/CVF Winter Conference on Applications of Computer Vision (WACV)},\n    month     = {January},\n    year      = {2024},\n    pages     = {6153-6163}\n}",
+    "image_full": "assets/figures/poise.png",
+    "image_width": 546,
+    "image_height": 560
+  },
+  {
+    "id": "voccl",
+    "title": "VOccl3D: A Video Benchmark Dataset for 3D Human Pose and Shape Estimation under real Occlusions",
+    "short": "VOccl3D",
+    "authors": "Yash Garg, Saketh Bachu, Arindam Dutta, Rohit Lal, Sarosij Bose, Calvin-Khang Ta, M. Salman Asif, Amit Roy-Chowdhury",
+    "year": "2025",
+    "venue": "ICCV 2025",
+    "award": "",
+    "topics": [
+      "human"
+    ],
+    "category": "Computer vision",
+    "image": "assets/voccl.png",
+    "image_alt": "Examples of people and realistic scene occlusions from the VOccl3D dataset.",
+    "summary": "A video benchmark with 3D body pose and shape annotations, realistic occlusions, varied clothing, and human motion for evaluating robust human perception.",
+    "links": [
+      [
+        "Paper",
+        "https://openaccess.thecvf.com/content/ICCV2025/html/Garg_VOccl3D_A_Video_Benchmark_Dataset_for_3D_Human_Pose_and_ICCV_2025_paper.html"
+      ],
+      [
+        "PDF",
+        "https://openaccess.thecvf.com/content/ICCV2025/papers/Garg_VOccl3D_A_Video_Benchmark_Dataset_for_3D_Human_Pose_and_ICCV_2025_paper.pdf"
+      ],
+      [
+        "arXiv",
+        "https://arxiv.org/abs/2508.06757"
+      ],
+      [
+        "Project",
+        "https://yashgarg98.github.io/VOccl3D-dataset/"
+      ]
+    ],
+    "bibtex": "@InProceedings{Garg_2025_ICCV,\n    author    = {Garg, Yash and Bachu, Saketh and Dutta, Arindam and Lal, Rohit and Bose, Sarosij and Ta, Calvin-Khang and Asif, M. Salman and Roy-Chowdhury, Amit},\n    title     = {VOccl3D: A Video Benchmark Dataset for 3D Human Pose and Shape Estimation under real Occlusions},\n    booktitle = {Proceedings of the IEEE/CVF International Conference on Computer Vision (ICCV)},\n    month     = {October},\n    year      = {2025},\n    pages     = {7350-7360}\n}",
+    "image_full": "assets/figures/voccl.png",
+    "image_width": 680,
+    "image_height": 483
+  },
+  {
+    "id": "stride",
+    "title": "STRIDE: Single-Video Based Temporally Continuous Occlusion-Robust 3D Pose Estimation",
+    "short": "STRIDE",
+    "authors": "Rohit Lal, Saketh Bachu, Yash Garg, Arindam Dutta, Calvin-Khang Ta, Hannah Dela Cruz, Dripta S. Raychaudhuri, M. Salman Asif, Amit Roy-Chowdhury",
+    "year": "2025",
+    "venue": "WACV 2025",
+    "award": "Oral",
+    "topics": [
+      "human"
+    ],
+    "category": "Computer vision",
+    "image": "assets/stride.png",
+    "image_alt": "A sequence of video frames and corresponding pose predictions from the STRIDE comparison.",
+    "summary": "Uses test-time training of a human motion prior to refine noisy 3D pose sequences into temporally consistent predictions under prolonged occlusion.",
+    "links": [
+      [
+        "Paper",
+        "https://openaccess.thecvf.com/content/WACV2025/html/Lal_STRIDE_Single-Video_Based_Temporally_Continuous_Occlusion-Robust_3D_Pose_Estimation_WACV_2025_paper.html"
+      ],
+      [
+        "PDF",
+        "https://openaccess.thecvf.com/content/WACV2025/papers/Lal_STRIDE_Single-Video_Based_Temporally_Continuous_Occlusion-Robust_3D_Pose_Estimation_WACV_2025_paper.pdf"
+      ],
+      [
+        "arXiv",
+        "https://arxiv.org/abs/2312.16221"
+      ],
+      [
+        "Code",
+        "https://github.com/take2rohit/stride"
+      ]
+    ],
+    "bibtex": "@InProceedings{Lal_2025_WACV,\n    author    = {Lal, Rohit and Bachu, Saketh and Garg, Yash and Dutta, Arindam and Ta, Calvin-Khang and Cruz, Hannah Dela and Raychaudhuri, Dripta S. and Asif, M. Salman and Roy-Chowdhury, Amit},\n    title     = {STRIDE: Single-Video Based Temporally Continuous Occlusion-Robust 3D Pose Estimation},\n    booktitle = {Proceedings of the Winter Conference on Applications of Computer Vision (WACV)},\n    month     = {February},\n    year      = {2025},\n    pages     = {794-803}\n}",
+    "image_full": "assets/figures/stride.png",
+    "image_width": 515,
+    "image_height": 560
+  },
+  {
+    "id": "post",
+    "title": "Prior-guided Source-free Domain Adaptation for Human Pose Estimation",
+    "short": "POST",
+    "authors": "Dripta S. Raychaudhuri, Calvin-Khang Ta, Arindam Dutta, Rohit Lal, Amit K. Roy-Chowdhury",
+    "year": "2023",
+    "venue": "ICCV 2023",
+    "award": "",
+    "topics": [
+      "human"
+    ],
+    "category": "Computer vision",
+    "image": "assets/post.png",
+    "image_alt": "Overview of source-free pose adaptation with a human pose prior.",
+    "summary": "Adapts a pose estimator to unlabeled target images without source data, using teacher-student consistency and a human pose prior.",
+    "links": [
+      [
+        "Paper",
+        "https://openaccess.thecvf.com/content/ICCV2023/html/Raychaudhuri_Prior-guided_Source-free_Domain_Adaptation_for_Human_Pose_Estimation_ICCV_2023_paper.html"
+      ],
+      [
+        "PDF",
+        "https://openaccess.thecvf.com/content/ICCV2023/papers/Raychaudhuri_Prior-guided_Source-free_Domain_Adaptation_for_Human_Pose_Estimation_ICCV_2023_paper.pdf"
+      ],
+      [
+        "arXiv",
+        "https://arxiv.org/abs/2308.13954"
+      ]
+    ],
+    "bibtex": "@InProceedings{Raychaudhuri_2023_ICCV,\n    author    = {Raychaudhuri, Dripta S. and Ta, Calvin-Khang and Dutta, Arindam and Lal, Rohit and Roy-Chowdhury, Amit K.},\n    title     = {Prior-guided Source-free Domain Adaptation for Human Pose Estimation},\n    booktitle = {Proceedings of the IEEE/CVF International Conference on Computer Vision (ICCV)},\n    month     = {October},\n    year      = {2023},\n    pages     = {14996-15006}\n}",
+    "image_full": "assets/figures/post.png",
+    "image_width": 680,
+    "image_height": 529
+  }
+]
