@@ -10,24 +10,18 @@ ROOT = Path(__file__).resolve().parent
 def render_publication(paper):
     esc = html.escape
     title = esc(paper['title'])
-    if paper.get('links'):
-        title = '<a href="{}">{}</a>'.format(esc(paper['links'][0][1], quote=True), title)
+    if paper.get('paper_url'):
+        title = '<a href="{}">{}</a>'.format(esc(paper['paper_url'], quote=True), title)
     authors = esc(paper['authors']).replace('Arindam Dutta', '<strong>Arindam Dutta</strong>')
     if paper.get('image'):
-        image = '<a class="paper-image" href="{}" target="_blank" rel="noopener" aria-label="View full-size figure for {}"><img src="{}" alt="{}" width="{}" height="{}" loading="lazy"></a>'.format(esc(paper.get('image_full', paper['image'])), esc(paper['short']), esc(paper['image']), esc(paper['image_alt']), paper['image_width'], paper['image_height'])
+        image = '<div class="paper-image"><img src="{}" alt="{}" width="{}" height="{}" loading="lazy"></div>'.format(esc(paper['image'], quote=True), esc(paper['image_alt'], quote=True), paper['image_width'], paper['image_height'])
     else:
         image = ''
-    links = ''.join('<a href="{}">{}</a>'.format(esc(url, quote=True), esc(label)) for label, url in paper.get('links', []))
-    citation = ''
-    if paper.get('bibtex'):
-        citation = '<details class="citation"><summary>BibTeX<span class="sr-only"> for {}</span></summary><pre>{}</pre></details>'.format(esc(paper['short']), esc(paper['bibtex']))
     award = '<span class="distinction">{}</span>'.format(esc(paper['award'])) if paper.get('award') else ''
-    summary = '<p class="paper-summary">{}</p>'.format(esc(paper['summary'])) if paper.get('summary') else ''
     return '''<article class="publication{modifier}" id="pub-{id}">
-{image}<div class="paper-info"><h4>{title}</h4><p class="authors">{authors}</p><p class="venue">{venue}{award}</p><div class="paper-links">{links}</div>{summary}{citation}</div></article>'''.format(
+{image}<div class="paper-info"><h4>{title}</h4><p class="authors">{authors}</p><p class="venue">{venue}{award}</p></div></article>'''.format(
         id=esc(paper['id']), modifier='' if image else ' text-only', image=image,
-        title=title, authors=authors, venue=esc(paper['venue']), award=award,
-        links=links, summary=summary, citation=citation)
+        title=title, authors=authors, venue=esc(paper['venue']), award=award)
 
 
 def main():
