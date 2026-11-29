@@ -61,7 +61,12 @@
         "Code",
         "https://github.com/arid29/POSTURE"
       ]
-    ]
+    ],
+    "image": "assets/posture.png",
+    "image_full": "assets/figures/posture.png",
+    "image_width": 648,
+    "image_height": 156,
+    "image_alt": "POSTURE body-part segmentation comparison: input photograph, source-only prediction, previous domain-adaptation method, and POSTURE."
   },
   {
     "id": "two-views",

@@ -1,6 +1,6 @@
 # Arindam Dutta's academic website
 
-Static academic portfolio prepared for **https://arid29.github.io/**. Deployment has not yet been performed. The intended GitHub repository is `arid29/arid29.github.io`.
+Static academic portfolio prepared for **https://arid29.github.io/**. Published from `arid29/arid29.github.io` using GitHub Pages.
 
 ## Preview
 
@@ -8,7 +8,7 @@ Open `index.html` directly in a browser. Alternatively, run `python3 -m http.ser
 
 ## Edit
 
-- `template.html`: biography, research, highlights, experience, education, service, and contact details.
+- `template.html`: biography, research, highlights, experience, education, and contact details.
 - `publications.json`: publication titles, authors, venues, links, summaries, images, and citations. The WACV 2027 statuses and under-review entries come from the supplied CV.
 - `styles.css`: responsive layout on a permanent white background. The page does not need JavaScript.
 - `assets/`: publication figures, local fonts, favicon, and the supplied portrait (`profile.jpeg`). The portrait uses the original image with its natural proportions.
@@ -31,6 +31,8 @@ The workflow in `.github/workflows/pages.yml` builds and publishes `_site/` on p
 Reference: [GitHub's custom Pages workflow documentation](https://docs.github.com/en/pages/getting-started-with-github-pages/using-custom-workflows-with-github-pages).
 
 ## Content and assets
+
+- POSTURE thumbnail and full figure: Figure 1 from [the supplied arXiv paper](https://arxiv.org/pdf/2407.03549), rendered directly from its first page. Copyright remains with the respective authors/publishers.
 
 - Biography, appointments, education, awards, service, publication selection, and acceptance statuses: the CV supplied by Arindam Dutta on November 22, 2026. Contact email follows the user's subsequent correction.
 - Published-paper titles, author ordering, bibliographic entries, and paper links: the individual official CVF pages linked in `publications.json`. Figures are rendered from the corresponding papers' first-page figures as lossless PNGs. Some thumbnails show a focused qualitative excerpt; the linked complete figures are in `assets/figures/`. Copyright remains with the respective authors/publishers.
