@@ -78,6 +78,19 @@
     "paper_url": ""
   },
   {
+    "id": "viewagent3d",
+    "short": "ViewAgent3D",
+    "title": "ViewAgent3D: A Training-Free Multi-View Pipeline for 3D Scene Understanding",
+    "authors": "Sarosij Bose, Arindam Dutta, Konstantinos Karydis, Amit K. Roy Chowdhury",
+    "year": "Under review",
+    "venue": "Under review",
+    "topics": [
+      "3d"
+    ],
+    "category": "3D scene understanding",
+    "paper_url": "https://arxiv.org/pdf/2611.28673"
+  },
+  {
     "id": "chrome",
     "title": "CHROME: Clothed Human Reconstruction with Occlusion-Resilience and Multiview-Consistency from a Single Image",
     "short": "CHROME",
