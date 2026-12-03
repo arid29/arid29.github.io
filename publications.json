@@ -66,6 +66,7 @@
   },
   {
     "id": "leaps",
+    "hidden": true,
     "short": "LEAPS",
     "title": "LEAPS: Learning Prediction Sets for Zero-Shot VLMs Without Target Calibration",
     "authors": "Arindam Dutta, Salil Koner, Sayak Nag, B. S. Manjunath, Amit K. Roy-Chowdhury",

@@ -16,6 +16,8 @@ Open `index.html` directly in a browser. Alternatively, run `python3 -m http.ser
 
 Under-review papers appear first, followed by publication years in descending order. First-author and coauthored work share the same list. Publication titles link directly to paper pages when a public URL is available. Entries show images, authors, and venues, with no extra link rows, summaries, or BibTeX.
 
+Set `"hidden": true` on a publication to omit it from the website while preserving its source entry. LEAPS is currently hidden; remove that flag to restore it. Author lists wrap between people, keeping each full name and its following comma together.
+
 After edits, run:
 
 ```bash

@@ -12,7 +12,13 @@ def render_publication(paper):
     title = esc(paper['title'])
     if paper.get('paper_url'):
         title = '<a href="{}">{}</a>'.format(esc(paper['paper_url'], quote=True), title)
-    authors = esc(paper['authors']).replace('Arindam Dutta', '<strong>Arindam Dutta</strong>')
+    names = [name.strip() for name in paper['authors'].split(',')]
+    author_spans = []
+    for i, name in enumerate(names):
+        label = '<strong>{}</strong>'.format(esc(name)) if name == 'Arindam Dutta' else esc(name)
+        comma = ',' if i < len(names) - 1 else ''
+        author_spans.append('<span class="author-name">{}{}</span>'.format(label, comma))
+    authors = ' '.join(author_spans)
     if paper.get('image'):
         image = '<div class="paper-image"><img src="{}" alt="{}" width="{}" height="{}" loading="lazy"></div>'.format(esc(paper['image'], quote=True), esc(paper['image_alt'], quote=True), paper['image_width'], paper['image_height'])
     else:
@@ -25,7 +31,8 @@ def render_publication(paper):
 
 
 def main():
-    papers = json.loads((ROOT / 'publications.json').read_text())
+    papers = [paper for paper in json.loads((ROOT / 'publications.json').read_text())
+              if not paper.get('hidden', False)]
     groups = []
     for year in ['Under review', '2027', '2026', '2025', '2024', '2023']:
         entries = [p for p in papers if p['year'] == year]
