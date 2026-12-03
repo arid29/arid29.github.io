@@ -12,7 +12,7 @@ Open `index.html` directly in a browser. Alternatively, run `python3 -m http.ser
 - `publications.json`: publication titles, authors, venues, paper-page URLs, and images. The WACV 2027 statuses and under-review entries come from the supplied CV.
 - `styles.css`: responsive layout on a permanent white background. The page does not need JavaScript.
 - `assets/`: publication figures, local fonts, favicon, and the supplied portrait (`profile.jpeg`). The portrait uses the original image with its natural proportions.
-- `ArindamDutta_CurriculumVitae.pdf`: the downloadable CV, with the email text and link corrected to `arindam.dutta@email.ucr.edu` as requested.
+- `ArindamDutta_CurriculumVitae.pdf`: the latest CV uploaded on December 2, 2026, published unchanged. The webpage's expected Ph.D. completion year is 2027, matching this CV.
 
 Under-review papers appear first, followed by publication years in descending order. First-author and coauthored work share the same list. Publication titles link directly to paper pages when a public URL is available. Entries show images, authors, and venues, with no extra link rows, summaries, or BibTeX.
 
